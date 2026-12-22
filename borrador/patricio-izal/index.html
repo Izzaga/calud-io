@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dr. Patricio M. Izal · Médico deportólogo en CABA (vista previa)</title>
+<style>
+  :root{--ink:#20282c;--muted:#5d676c;--line:#e3e1dc;--bg:#fbfaf7;--soft:#f2efe9;--accent:#9a4b1f;--accent-dark:#783a17;--accent-soft:#f6ece6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.2;margin:0}
+  h1{font-size:2.2rem}
+  h2{font-size:1.7rem;margin-bottom:10px}
+  h3{font-size:1.15rem;margin-bottom:4px}
+  p{margin:0 0 14px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .lead{color:var(--muted);max-width:640px}
+  .small{font-size:.88rem;color:var(--muted)}
+
+  .preview{background:#fff3cd;color:#664d03;font-size:.8rem;text-align:center;padding:6px 12px;border-bottom:1px solid #f1e2a8}
+
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+  .logo{text-decoration:none;color:var(--ink);line-height:1.3}
+  .logo b{display:block;font-family:Georgia,serif;font-weight:normal;font-size:1.15rem}
+  .logo span{font-size:.8rem;color:var(--muted)}
+  header nav{display:none;gap:22px;font-size:.92rem}
+  header nav a{color:var(--ink);text-decoration:none}
+  header nav a:hover{color:var(--accent)}
+
+  .btn{display:inline-block;padding:11px 18px;border-radius:4px;border:1px solid var(--accent);font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer;background:#fff;color:var(--accent)}
+  .btn.main{background:var(--accent);color:#fff}
+  .btn.main:hover{background:var(--accent-dark)}
+  .btn.sm{padding:8px 14px;font-size:.88rem}
+
+  section{padding:52px 0}
+  section.alt{background:var(--soft)}
+  .intro{background:#fff;padding:52px 0 48px;border-bottom:1px solid var(--line)}
+  .intro .role{font-size:1.1rem;color:var(--accent);margin:10px 0 16px}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 20px}
+  .facts{font-size:.9rem;color:var(--muted);margin:0}
+  .facts span+span::before{content:"·";margin:0 8px;color:#b5b5b0}
+
+  /* ATM */
+  .symptoms{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+  .symptoms li{background:#fff;border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 4px 4px 0}
+  .symptoms b{display:block}
+  .symptoms span{font-size:.94rem;color:var(--muted)}
+  .note{background:var(--accent-soft);border-radius:6px;padding:20px 22px;margin-top:22px}
+  .note p:last-child{margin:0}
+
+  /* tratamientos */
+  .treat{display:grid;gap:0 36px;margin-top:20px}
+  .treat div{padding:14px 0;border-top:1px solid var(--line)}
+  .treat p{margin:0;font-size:.94rem;color:var(--muted)}
+
+  /* sobre mí */
+  .about{display:grid;gap:28px}
+  .edu{list-style:none;padding:0;margin:0}
+  .edu li{padding:10px 0;border-top:1px solid var(--line)}
+  .edu li:first-child{border-top:0;padding-top:0}
+  .edu b{display:block;font-weight:600}
+  .edu span{font-size:.9rem;color:var(--muted)}
+  .reviews{margin-top:18px;font-size:.94rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px 14px}
+
+  /* turnos */
+  .booking{display:grid;gap:24px}
+  .demo{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px}
+  .demo-note{font-size:.82rem;color:#664d03;background:#fff3cd;border-radius:4px;padding:6px 10px;display:inline-block;margin-bottom:12px}
+  .demo label{display:block;font-size:.88rem;color:var(--muted);margin:16px 0 6px}
+  .demo select,.demo input{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #ccc;border-radius:4px;background:#fff}
+  .days,.slots{display:flex;flex-wrap:wrap;gap:6px}
+  .days button,.slots button{font:inherit;font-size:.9rem;padding:8px 10px;border:1px solid #ccc;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}
+  .days button{min-width:76px;text-transform:capitalize}
+  .days button[aria-pressed="true"],.slots button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .row2{display:grid;gap:0 12px}
+  .demo .btn{margin-top:18px}
+  #summary{font-size:.9rem;color:var(--muted);margin-top:14px}
+  #demoMsg{display:none;margin-top:12px;font-size:.92rem;background:var(--accent-soft);border-radius:4px;padding:10px 12px}
+
+  /* info y contacto */
+  .info{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:8px}
+  .info div{background:#fff;border:1px solid var(--line);border-radius:4px;padding:14px}
+  .info b{display:block;font-size:.95rem}
+  .info span{font-size:.88rem;color:var(--muted)}
+  .contact{display:grid;gap:24px}
+  dl{margin:0}
+  dt{font-weight:600;margin-top:14px}
+  dt:first-child{margin-top:0}
+  dd{margin:2px 0 0;color:var(--ink)}
+
+  /* faq */
+  .faq{max-width:720px}
+  details{border-top:1px solid var(--line);padding:14px 0}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:8px 0 0;color:var(--muted)}
+
+  footer{padding:28px 0 90px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);background:#fff}
+
+  .wa{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .wa svg{width:28px;height:28px;fill:#fff}
+
+  @media (min-width:600px){
+    .symptoms{grid-template-columns:1fr 1fr}
+    .row2{grid-template-columns:1fr 1fr}
+    .info{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (min-width:860px){
+    h1{font-size:2.7rem}
+    header nav{display:flex}
+    section{padding:68px 0}
+    .treat{grid-template-columns:1fr 1fr}
+    .about{grid-template-columns:1.2fr .8fr;gap:48px}
+    .booking{grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+    .contact{grid-template-columns:1fr 1fr;gap:48px}
+    footer{padding-bottom:28px}
+  }
+
+  .chips{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.92rem}
+  .exp{list-style:none;padding:0;margin:18px 0 0}
+  .exp li{font-size:.92rem;color:var(--muted);padding:4px 0}
+  .addr{margin-bottom:6px}
+
+  .steps{display:flex;gap:4px;list-style:none;padding:0;margin:14px 0 18px;font-size:.78rem;color:var(--muted)}
+  .steps li{flex:1;text-align:center;border-top:3px solid var(--line);padding-top:6px}
+  .steps li.on{border-color:var(--accent);color:var(--ink,#222);font-weight:600}
+  .ficha{display:flex;gap:14px;align-items:flex-start;background:var(--accent-soft);border-radius:8px;padding:14px;margin-bottom:18px}
+  .ficha .av{flex:0 0 52px;height:52px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:1.1rem}
+  .ficha b{display:block}
+  .ficha p{margin:2px 0;font-size:.9rem}
+  .ficha a{font-size:.88rem}
+  .paso{font-weight:600;margin:20px 0 6px;font-size:1rem}
+  .infobox{border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px 14px}
+  .infobox div{padding:5px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+  .infobox div:last-child{border-bottom:0}
+  .infobox b{display:block;font-size:.85rem;color:var(--muted);font-weight:600}
+  .ej{display:inline-block;font-size:.72rem;background:#fff4d6;color:#7a5b00;border-radius:3px;padding:1px 6px;margin-left:6px}
+  .filtro{display:flex;flex-wrap:wrap;gap:6px}
+  .slots button small{display:block;font-size:.7rem;opacity:.75}
+  .pago-nota{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+</style>
+</head>
+<body>
+
+<div class="preview"><strong>Borrador de muestra preparado por CALUD.IO.</strong> No está publicado para pacientes. <a href="/" style="color:inherit">Conocé CALUD.IO</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><b>Dr. Patricio M. Izal</b><span>Medicina del deporte y longevidad</span></a>
+    <nav><a href="#enfoque">Qué hago</a><a href="#servicios">Servicios</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn main sm" href="#turnos">Pedir turno</a>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="wrap">
+      <h1>Dr. Patricio M. Izal</h1>
+      <p class="role">Médico deportólogo · Lesiones, aptos físicos y rendimiento</p>
+      <p class="lead">Todo lo relacionado con el mundo del deporte: lesiones deportivas, aptos físicos, tests de rendimiento, nutrición deportiva y prescripción del ejercicio según tu edad, género y condición. Consultorio en CABA.</p>
+      <div class="buttons">
+        <a class="btn main" href="#turnos">Pedir turno online</a>
+        <a class="btn" href="https://wa.me/5491130003471?text=Hola%20Patricio%2C%20quisiera%20consultar%20por%20un%20turno." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+      <p class="facts"><span>CABA</span><span>Médico deportólogo</span><span>Turnos por WhatsApp</span></p>
+    </div>
+  </section>
+
+  <section id="enfoque">
+    <div class="wrap">
+      <h2>Mejorar tu vida deportiva desde todos los aspectos</h2>
+      <p class="lead">Acompaño tanto a quien recién empieza a entrenar como a quien compite. Algunas de las consultas más frecuentes:</p>
+      <ul class="chips"><li>Lesiones deportivas</li><li>Desgarros y esguinces</li><li>Dolor</li><li>Apto físico</li><li>Chequeo deportivo</li><li>Zonas de entrenamiento</li><li>Hidratación</li><li>Fuerza</li><li>Composición corporal</li><li>Plan de ejercicio</li></ul>
+      <div class="note"><p>Cada evaluación se adapta a tu deporte, tu edad y tus objetivos, para que entrenes mejor y con menos riesgo de lesiones.</p><p class="small">Esta información es general y no reemplaza una consulta profesional.</p></div>
+    </div>
+  </section>
+
+  <section id="servicios" class="alt">
+    <div class="wrap">
+      <h2>Servicios</h2>
+      <div class="treat">
+        <div><h3>Lesiones deportivas</h3><p>Prevención, diagnóstico y tratamiento de lesiones.</p></div>
+        <div><h3>Aptos físicos y chequeos deportivos</h3><p>Con ergometría, ecocardiograma y electrocardiograma.</p></div>
+        <div><h3>Test de lactato</h3><p>Para conocer tus zonas de entrenamiento y cómo usás la energía al hacer esfuerzo.</p></div>
+        <div><h3>Test de sudoración e hidratación</h3><p>Para saber cuánto y qué tomar cuando entrenás.</p></div>
+        <div><h3>Test de fuerza</h3><p>Evaluación de tren superior, tren inferior, cadera y core.</p></div>
+        <div><h3>Ecografía musculoesquelética</h3><p>Para ver desgarros, esguinces y luxaciones.</p></div>
+        <div><h3>Nutrición deportiva y antropometría</h3></div>
+        <div><h3>Tratamiento del dolor</h3><p>Tratamiento médico del dolor.</p></div>
+        <div><h3>Prescripción del ejercicio y longevidad</h3><p>Planificación del entrenamiento adecuado para vos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <div class="wrap about">
+      <div>
+        <h2>Sobre mí</h2>
+        <p>Soy médico, recibido en la Facultad de Medicina de la Universidad de Buenos Aires, y me especialicé en Medicina del Deporte en el CENARD. Hoy soy médico del plantel profesional de fútbol del Club Ferrocarril Oeste y tengo mi propio centro de medicina del deporte y longevidad.</p><p>La salud de mis pacientes es siempre mi prioridad, y le doy mucho valor a la relación médico-paciente.</p>
+        
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">Formación</h3>
+        <ul class="edu">
+          <li><b>Médico</b><span>Facultad de Medicina, Universidad de Buenos Aires (UBA)</span></li>
+          <li><b>Especialización en Medicina del Deporte</b><span>CENARD</span></li>
+        </ul>
+        <h3 style="margin:28px 0 8px">Experiencia</h3><ul class="exp"><li>Médico del plantel profesional de fútbol, Club Ferrocarril Oeste</li><li>Sanatorio Dr. Julio Méndez</li><li>Sanatorio de los Arcos</li><li>Hospital Británico</li><li>Centro propio de medicina del deporte y longevidad</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="turnos" class="alt">
+    <div class="wrap booking">
+      <div>
+        <h2>Turnos online</h2>
+        <p>Mirá qué incluye la consulta, elegí el día y el horario, y confirmá. Te llega la confirmación y un recordatorio por WhatsApp antes del turno.</p>
+        <p class="small">¿Preferís hablar antes? Escribí por WhatsApp o llamá al <a href="tel:+541130003471">011 3000-3471</a>.</p>
+      </div>
+      <form class="demo" onsubmit="return false" data-lugares='["CABA"]'>
+        <span class="demo-note">Demostración: este turnero no reserva turnos reales.</span>
+        <ol class="steps"><li class="on">Info</li><li class="on">Agenda</li><li>Datos</li><li>Pago</li><li>Listo</li></ol>
+        <div class="ficha"><div class="av">PI</div><div><b>Dr. Patricio M. Izal</b><p>Médico deportólogo · Lesiones, aptos físicos y rendimiento</p><p>Médico, Facultad de Medicina, Universidad de Buenos Aires (UBA)</p><p>Atiende: Lesiones deportivas, Desgarros y esguinces, Dolor, Apto físico.</p><a href="#sobre-mi">Ver formación y experiencia</a></div></div>
+        <p class="paso">1. Antes de elegir el horario</p>
+        <div class="infobox"><div><b>Tipos de consulta</b>Primera consulta, Lesión deportiva, Apto físico / chequeo, Test de lactato o de fuerza, Ecografía musculoesquelética.</div><div><b>Coberturas</b>Consultá por tu obra social o prepaga.</div><div><b>Duración<span class=ej>Ejemplo: lo definís vos</span></b>45 minutos</div><div><b>Cambios y cancelaciones<span class=ej>Ejemplo: lo definís vos</span></b>Hasta 24 horas antes, desde el recordatorio de WhatsApp.</div></div>
+        <p class="paso">2. Elegí tu turno</p>
+        <label for="motivo">Motivo</label>
+        <select id="motivo"><option>Primera consulta</option><option>Lesión deportiva</option><option>Apto físico / chequeo</option><option>Test de lactato o de fuerza</option><option>Ecografía musculoesquelética</option></select>
+        
+        <label>Día</label>
+        <div class="days" id="days"></div>
+        <label>Horario (de ejemplo)</label>
+        <div class="slots" id="slots"></div>
+        <p class="paso">3. Tus datos</p>
+        <div class="row2">
+          <div><label for="nom">Nombre y apellido</label><input id="nom" type="text" autocomplete="off"></div>
+          <div><label for="cel">Celular</label><input id="cel" type="tel" autocomplete="off"></div>
+        </div>
+        <p class="paso">4. Confirmar con seña (opcional)</p>
+        <div class="filtro" id="pago"><button type="button" aria-pressed="false">Seña con MercadoPago</button><button type="button" aria-pressed="false">Transferencia</button><button type="button" aria-pressed="true">Pago en la consulta</button></div>
+        <p class="pago-nota">Si el profesional lo activa, la seña confirma el turno y bajan las ausencias. En esta demostración no se cobra nada.</p>
+        <p class="paso">5. Listo</p>
+        <div id="summary">Elegí un día y un horario.</div>
+        <button type="button" class="btn main" id="confirm">Confirmar turno</button>
+        <div id="demoMsg" role="status">Es una demostración de CALUD.IO: no se reservó ningún turno, no se cobró nada y no se envió ningún dato. En el sitio real, el turno queda agendado y el paciente recibe la confirmación y el recordatorio.</div>
+      </form>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Información práctica</h2>
+      <div class="info"><div><b>Coberturas</b><span>Consultá por tu obra social o prepaga.</span></div><div><b>Deportistas de todos los niveles</b><span>Desde quien empieza hasta quien compite.</span></div><div><b>Aptos con estudios</b><span>Ergometría, ecocardiograma y electrocardiograma.</span></div><div><b>Turnos</b><span>Online o por WhatsApp.</span></div></div>
+      <div class="contact" style="margin-top:40px">
+        <div>
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dónde atiendo</dt>
+            <dd class="addr"><b>Consultorio CABA</b><br>Tte. Gral. Juan D. Perón 4177, CABA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Teniente+General+Juan+Domingo+Per%C3%B3n+4177+CABA" target="_blank" rel="noopener">Ver en Google Maps</a></dd>
+            <dt>Teléfono</dt>
+            <dd><a href="tel:+541130003471">011 3000-3471</a> · <a href="https://wa.me/5491130003471" target="_blank" rel="noopener">WhatsApp</a></dd>
+            <dt>Horarios</dt>
+            <dd>Con turno previo. La disponibilidad se ve en el turnero.</dd>
+          </dl>
+        </div>
+        <div class="faq">
+          <h2>Preguntas frecuentes</h2>
+          <details><summary>¿Hacés aptos físicos?</summary><p>Sí, hago aptos físicos y chequeos deportivos con ergometría, ecocardiograma y electrocardiograma.</p></details><details><summary>¿Para qué sirve el test de lactato?</summary><p>Para conocer tus zonas de entrenamiento y cómo usa la energía tu cuerpo durante el esfuerzo, y así entrenar mejor.</p></details><details><summary>¿Atendés lesiones?</summary><p>Sí, trabajo en la prevención, el diagnóstico y el tratamiento de lesiones deportivas.</p></details><details><summary>¿Puedo cambiar o cancelar el turno?</summary><p>Sí, podés reprogramarlo o cancelarlo desde el recordatorio que te llega por WhatsApp.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">Dr. Patricio M. Izal · Tte. Gral. Juan D. Perón 4177, CABA</p>
+    <p style="margin:6px 0 0">Vista previa de ejemplo preparada por CALUD.IO con datos públicos, para mostrar cómo podría verse el sitio. No es el sitio oficial y el turnero es una demostración.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5491130003471?text=Hola%20Patricio%2C%20quisiera%20consultar%20por%20un%20turno." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+
+<script>
+(function(){
+  function group(el, cb){
+    if(!el) return;
+    el.addEventListener('click', function(ev){
+      var b=ev.target.closest('button'); if(!b) return;
+      el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); if(cb) cb(b);
+    });
+  }
+  var form=document.querySelector('form.demo');
+  var lugares=JSON.parse(form.dataset.lugares||'[]');
+  var days=document.getElementById('days'), slots=document.getElementById('slots'), motivo=document.getElementById('motivo');
+  var lugarEl=document.getElementById('lugar'), pagoEl=document.getElementById('pago');
+  var steps=form.querySelectorAll('.steps li');
+  var st={day:null,seed:1,slot:null,lugar:lugares.length>1?'Todos':(lugares[0]||''),pago:'Pago en la consulta'};
+  var wd=['dom','lun','mar','mié','jue','vie','sáb'];
+  var d=new Date(); d.setDate(d.getDate()+1); var n=0;
+  while(n<6){
+    var dm=d.getDate()+'/'+(d.getMonth()+1);
+    if(d.getDay()>0 && d.getDay()<6 && ['24/12','25/12','31/12','1/1'].indexOf(dm)<0){
+      var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed','false');
+      b.dataset.seed=d.getDate(); b.textContent=wd[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1);
+      days.appendChild(b); n++;
+    }
+    d.setDate(d.getDate()+1);
+  }
+  var times=['9:00','9:40','10:20','11:00','11:40','14:00','14:40','15:20','16:00','16:40','17:20','18:00'];
+  function render(){
+    slots.innerHTML=''; st.slot=null;
+    var li=lugares.indexOf(st.lugar);
+    times.forEach(function(t,i){
+      if((i*7+st.seed+(li+1)*3)%4===0) return;
+      var where = li>=0 ? st.lugar : lugares[(i+st.seed)%lugares.length];
+      var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed','false');
+      b.dataset.t=t; b.dataset.w=where;
+      b.innerHTML=t+(lugares.length>1 && li<0 ? '<small>'+where+'</small>' : '');
+      slots.appendChild(b);
+    });
+  }
+  function mark(k){ steps.forEach(function(s,i){ s.className = i<k ? 'on' : ''; }); }
+  function summary(){
+    var ok = st.day && st.slot;
+    document.getElementById('summary').textContent = ok
+      ? motivo.value+' · '+st.day+' · '+st.slot.t+' h'+(st.slot.w?' · '+st.slot.w:'')+' · '+st.pago : 'Elegí un día y un horario.';
+    var datos = document.getElementById('nom').value && document.getElementById('cel').value;
+    mark(ok ? (datos ? 4 : 3) : 2);
+  }
+  group(days, function(b){ st.day=b.textContent; st.seed=+b.dataset.seed; render(); summary(); });
+  group(slots, function(b){ st.slot={t:b.dataset.t,w:b.dataset.w}; summary(); });
+  group(lugarEl, function(b){ st.lugar=b.textContent; render(); summary(); });
+  group(pagoEl, function(b){ st.pago=b.textContent; summary(); });
+  motivo.addEventListener('change', summary);
+  ['nom','cel'].forEach(function(id){ document.getElementById(id).addEventListener('input', summary); });
+  days.querySelector('button').click();
+  document.getElementById('confirm').addEventListener('click', function(){
+    mark(5); document.getElementById('demoMsg').style.display='block';
+  });
+})();
+</script>
+</body>
+</html>

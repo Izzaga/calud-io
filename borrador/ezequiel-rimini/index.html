@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lic. Ezequiel Rimini · Kinesiólogo osteópata en Belgrano (vista previa)</title>
+<style>
+  :root{--ink:#20282c;--muted:#5d676c;--line:#e3e1dc;--bg:#fbfaf7;--soft:#f2efe9;--accent:#5b4b8a;--accent-dark:#463a6b;--accent-soft:#efecf6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.2;margin:0}
+  h1{font-size:2.2rem}
+  h2{font-size:1.7rem;margin-bottom:10px}
+  h3{font-size:1.15rem;margin-bottom:4px}
+  p{margin:0 0 14px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .lead{color:var(--muted);max-width:640px}
+  .small{font-size:.88rem;color:var(--muted)}
+
+  .preview{background:#fff3cd;color:#664d03;font-size:.8rem;text-align:center;padding:6px 12px;border-bottom:1px solid #f1e2a8}
+
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+  .logo{text-decoration:none;color:var(--ink);line-height:1.3}
+  .logo b{display:block;font-family:Georgia,serif;font-weight:normal;font-size:1.15rem}
+  .logo span{font-size:.8rem;color:var(--muted)}
+  header nav{display:none;gap:22px;font-size:.92rem}
+  header nav a{color:var(--ink);text-decoration:none}
+  header nav a:hover{color:var(--accent)}
+
+  .btn{display:inline-block;padding:11px 18px;border-radius:4px;border:1px solid var(--accent);font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer;background:#fff;color:var(--accent)}
+  .btn.main{background:var(--accent);color:#fff}
+  .btn.main:hover{background:var(--accent-dark)}
+  .btn.sm{padding:8px 14px;font-size:.88rem}
+
+  section{padding:52px 0}
+  section.alt{background:var(--soft)}
+  .intro{background:#fff;padding:52px 0 48px;border-bottom:1px solid var(--line)}
+  .intro .role{font-size:1.1rem;color:var(--accent);margin:10px 0 16px}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 20px}
+  .facts{font-size:.9rem;color:var(--muted);margin:0}
+  .facts span+span::before{content:"·";margin:0 8px;color:#b5b5b0}
+
+  /* ATM */
+  .symptoms{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+  .symptoms li{background:#fff;border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 4px 4px 0}
+  .symptoms b{display:block}
+  .symptoms span{font-size:.94rem;color:var(--muted)}
+  .note{background:var(--accent-soft);border-radius:6px;padding:20px 22px;margin-top:22px}
+  .note p:last-child{margin:0}
+
+  /* tratamientos */
+  .treat{display:grid;gap:0 36px;margin-top:20px}
+  .treat div{padding:14px 0;border-top:1px solid var(--line)}
+  .treat p{margin:0;font-size:.94rem;color:var(--muted)}
+
+  /* sobre mí */
+  .about{display:grid;gap:28px}
+  .edu{list-style:none;padding:0;margin:0}
+  .edu li{padding:10px 0;border-top:1px solid var(--line)}
+  .edu li:first-child{border-top:0;padding-top:0}
+  .edu b{display:block;font-weight:600}
+  .edu span{font-size:.9rem;color:var(--muted)}
+  .reviews{margin-top:18px;font-size:.94rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px 14px}
+
+  /* turnos */
+  .booking{display:grid;gap:24px}
+  .demo{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px}
+  .demo-note{font-size:.82rem;color:#664d03;background:#fff3cd;border-radius:4px;padding:6px 10px;display:inline-block;margin-bottom:12px}
+  .demo label{display:block;font-size:.88rem;color:var(--muted);margin:16px 0 6px}
+  .demo select,.demo input{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #ccc;border-radius:4px;background:#fff}
+  .days,.slots{display:flex;flex-wrap:wrap;gap:6px}
+  .days button,.slots button{font:inherit;font-size:.9rem;padding:8px 10px;border:1px solid #ccc;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}
+  .days button{min-width:76px;text-transform:capitalize}
+  .days button[aria-pressed="true"],.slots button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .row2{display:grid;gap:0 12px}
+  .demo .btn{margin-top:18px}
+  #summary{font-size:.9rem;color:var(--muted);margin-top:14px}
+  #demoMsg{display:none;margin-top:12px;font-size:.92rem;background:var(--accent-soft);border-radius:4px;padding:10px 12px}
+
+  /* info y contacto */
+  .info{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:8px}
+  .info div{background:#fff;border:1px solid var(--line);border-radius:4px;padding:14px}
+  .info b{display:block;font-size:.95rem}
+  .info span{font-size:.88rem;color:var(--muted)}
+  .contact{display:grid;gap:24px}
+  dl{margin:0}
+  dt{font-weight:600;margin-top:14px}
+  dt:first-child{margin-top:0}
+  dd{margin:2px 0 0;color:var(--ink)}
+
+  /* faq */
+  .faq{max-width:720px}
+  details{border-top:1px solid var(--line);padding:14px 0}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:8px 0 0;color:var(--muted)}
+
+  footer{padding:28px 0 90px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);background:#fff}
+
+  .wa{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .wa svg{width:28px;height:28px;fill:#fff}
+
+  @media (min-width:600px){
+    .symptoms{grid-template-columns:1fr 1fr}
+    .row2{grid-template-columns:1fr 1fr}
+    .info{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (min-width:860px){
+    h1{font-size:2.7rem}
+    header nav{display:flex}
+    section{padding:68px 0}
+    .treat{grid-template-columns:1fr 1fr}
+    .about{grid-template-columns:1.2fr .8fr;gap:48px}
+    .booking{grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+    .contact{grid-template-columns:1fr 1fr;gap:48px}
+    footer{padding-bottom:28px}
+  }
+
+  .chips{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.92rem}
+  .exp{list-style:none;padding:0;margin:18px 0 0}
+  .exp li{font-size:.92rem;color:var(--muted);padding:4px 0}
+  .addr{margin-bottom:6px}
+
+  .steps{display:flex;gap:4px;list-style:none;padding:0;margin:14px 0 18px;font-size:.78rem;color:var(--muted)}
+  .steps li{flex:1;text-align:center;border-top:3px solid var(--line);padding-top:6px}
+  .steps li.on{border-color:var(--accent);color:var(--ink,#222);font-weight:600}
+  .ficha{display:flex;gap:14px;align-items:flex-start;background:var(--accent-soft);border-radius:8px;padding:14px;margin-bottom:18px}
+  .ficha .av{flex:0 0 52px;height:52px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:1.1rem}
+  .ficha b{display:block}
+  .ficha p{margin:2px 0;font-size:.9rem}
+  .ficha a{font-size:.88rem}
+  .paso{font-weight:600;margin:20px 0 6px;font-size:1rem}
+  .infobox{border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px 14px}
+  .infobox div{padding:5px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+  .infobox div:last-child{border-bottom:0}
+  .infobox b{display:block;font-size:.85rem;color:var(--muted);font-weight:600}
+  .ej{display:inline-block;font-size:.72rem;background:#fff4d6;color:#7a5b00;border-radius:3px;padding:1px 6px;margin-left:6px}
+  .filtro{display:flex;flex-wrap:wrap;gap:6px}
+  .slots button small{display:block;font-size:.7rem;opacity:.75}
+  .pago-nota{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+</style>
+</head>
+<body>
+
+<div class="preview"><strong>Borrador de muestra preparado por CALUD.IO.</strong> No está publicado para pacientes. <a href="/" style="color:inherit">Conocé CALUD.IO</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><b>Lic. Ezequiel Rimini</b><span>Osteopatía · Belgrano</span></a>
+    <nav><a href="#enfoque">Qué trato</a><a href="#servicios">Servicios</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn main sm" href="#turnos">Pedir turno</a>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="wrap">
+      <h1>Lic. Ezequiel Rimini</h1>
+      <p class="role">Kinesiólogo osteópata · Osteopatía y terapia manual</p>
+      <p class="lead">Osteopatía, te hace bien. Sesiones personalizadas de terapia manual suave, preventiva o terapéutica, para dolores musculares, de columna, cefaleas, lesiones deportivas y más. Consultorio en Belgrano.</p>
+      <div class="buttons">
+        <a class="btn main" href="#turnos">Pedir turno online</a>
+        
+      </div>
+      <p class="facts"><span>Belgrano, CABA</span><span>Sesiones de 1 hora</span><span>Consultorio desde 2011</span></p>
+    </div>
+  </section>
+
+  <section id="enfoque">
+    <div class="wrap">
+      <h2>¿Dolor de espalda, cuello o cabeza?</h2>
+      <p class="lead">La osteopatía mira el cuerpo como una unidad, no solo el síntoma. Algunas de las consultas más frecuentes:</p>
+      <ul class="chips"><li>Dolores musculares</li><li>Cervicalgia</li><li>Dorsalgia</li><li>Lumbalgia</li><li>Hernias</li><li>Ciática</li><li>Mareos</li><li>Cefaleas</li><li>Lesiones deportivas</li><li>Trastornos viscerales</li><li>Afecciones craneofaciales</li></ul>
+      <div class="note"><p>Suelen hacer falta de 3 a 5 sesiones para ver cómo responde el cuerpo; los cuadros crónicos pueden necesitar más. La osteopatía se puede combinar con kinesiología, RPG y otras disciplinas.</p><p class="small">Esta información es general y no reemplaza una consulta profesional.</p></div>
+    </div>
+  </section>
+
+  <section id="servicios" class="alt">
+    <div class="wrap">
+      <h2>Servicios</h2>
+      <div class="treat">
+        <div><h3>Osteopatía</h3><p>Terapia manual suave que trata el cuerpo como una unidad, para recuperar movilidad y aliviar el dolor.</p></div>
+        <div><h3>Primera consulta</h3><p>Historia clínica, examen osteopático completo, diagnóstico y un primer tratamiento.</p></div>
+        <div><h3>Afecciones de columna</h3></div>
+        <div><h3>Lesiones deportivas y del aparato locomotor</h3></div>
+        <div><h3>Afecciones craneofaciales</h3></div>
+        <div><h3>Molestias funcionales de órganos internos</h3></div>
+        <div><h3>Ejercicios y postura</h3><p>Ejercicios específicos y consejos de hábitos e higiene postural para el día a día.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <div class="wrap about">
+      <div>
+        <h2>Sobre mí</h2>
+        <p>Soy licenciado en Kinesiología y Fisiatría por la Universidad de Buenos Aires (UBA) y me especialicé en Osteopatía en la Escuela Osteopática de Buenos Aires (EOBA), donde terminé en 2013. Además hice posgrados en el método McKenzie, posturología, cadenas miofasciales y terapia manual.</p><p>Atiendo en mi consultorio desde 2011. Cada sesión es personalizada y dura alrededor de una hora: empiezo con una charla y un examen físico, y además del tratamiento te doy ejercicios y consejos de postura para que sigas mejorando entre sesiones.</p>
+        
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">Formación</h3>
+        <ul class="edu">
+          <li><b>Licenciatura en Kinesiología y Fisiatría</b><span>Universidad de Buenos Aires (UBA) · MN 13.160</span></li>
+          <li><b>Osteopatía</b><span>Escuela Osteopática de Buenos Aires (EOBA), 2013</span></li>
+          <li><b>Posturología en Osteopatía</b><span>EOBA</span></li>
+          <li><b>Diagnóstico y Terapia Mecánica, método McKenzie</b><span>Certificación internacional MDT</span></li>
+          <li><b>Reeducación Global de las Cadenas Miofasciales</b><span>Posgrado, Facultad de Medicina (UBA)</span></li>
+          <li><b>Principios biomecánicos de Mac Conaill y Kaltenborn</b><span>Posgrado, Facultad de Medicina (UBA)</span></li>
+          <li><b>Terapia Manual y Concepto Maitland</b><span>Physioeduca</span></li>
+          <li><b>Kinesiología Aplicada</b><span>Osteoklinik</span></li>
+        </ul>
+        <h3 style="margin:28px 0 8px">Experiencia</h3><ul class="exp"><li>Consultorio particular desde 2011</li><li>AKI, Asistencia Kinésica Integral (RPG)</li><li>Prácticas en el Hospital de Clínicas, el Hospital Pirovano, el Policlínico Bancario y el I.N.T.R.A.R.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="turnos" class="alt">
+    <div class="wrap booking">
+      <div>
+        <h2>Turnos online</h2>
+        <p>Mirá qué incluye la consulta, elegí el día y el horario, y confirmá. Te llega la confirmación y un recordatorio por WhatsApp antes del turno.</p>
+        <p class="small">¿Preferís hablar antes? Escribí por WhatsApp o llamá al <a href="tel:+541147783710">(011) 4778-3710</a>.</p>
+      </div>
+      <form class="demo" onsubmit="return false" data-lugares='["Belgrano"]'>
+        <span class="demo-note">Demostración: este turnero no reserva turnos reales.</span>
+        <ol class="steps"><li class="on">Info</li><li class="on">Agenda</li><li>Datos</li><li>Pago</li><li>Listo</li></ol>
+        <div class="ficha"><div class="av">ER</div><div><b>Lic. Ezequiel Rimini</b><p>Kinesiólogo osteópata · Osteopatía y terapia manual</p><p>Licenciatura en Kinesiología y Fisiatría, Universidad de Buenos Aires (UBA) · MN 13.160</p><p>Atiende: Dolores musculares, Cervicalgia, Dorsalgia, Lumbalgia.</p><a href="#sobre-mi">Ver formación y experiencia</a></div></div>
+        <p class="paso">1. Antes de elegir el horario</p>
+        <div class="infobox"><div><b>Tipos de consulta</b>Primera consulta, Sesión de osteopatía, Dolor de columna, Lesión deportiva.</div><div><b>Coberturas</b>Consultá por tu obra social o prepaga.</div><div><b>Duración</b>Alrededor de 1 hora</div><div><b>Cambios y cancelaciones<span class=ej>Ejemplo: lo definís vos</span></b>Hasta 24 horas antes, desde el recordatorio de WhatsApp.</div></div>
+        <p class="paso">2. Elegí tu turno</p>
+        <label for="motivo">Motivo</label>
+        <select id="motivo"><option>Primera consulta</option><option>Sesión de osteopatía</option><option>Dolor de columna</option><option>Lesión deportiva</option></select>
+        
+        <label>Día</label>
+        <div class="days" id="days"></div>
+        <label>Horario (de ejemplo)</label>
+        <div class="slots" id="slots"></div>
+        <p class="paso">3. Tus datos</p>
+        <div class="row2">
+          <div><label for="nom">Nombre y apellido</label><input id="nom" type="text" autocomplete="off"></div>
+          <div><label for="cel">Celular</label><input id="cel" type="tel" autocomplete="off"></div>
+        </div>
+        <p class="paso">4. Confirmar con seña (opcional)</p>
+        <div class="filtro" id="pago"><button type="button" aria-pressed="false">Seña con MercadoPago</button><button type="button" aria-pressed="false">Transferencia</button><button type="button" aria-pressed="true">Pago en la consulta</button></div>
+        <p class="pago-nota">Si el profesional lo activa, la seña confirma el turno y bajan las ausencias. En esta demostración no se cobra nada.</p>
+        <p class="paso">5. Listo</p>
+        <div id="summary">Elegí un día y un horario.</div>
+        <button type="button" class="btn main" id="confirm">Confirmar turno</button>
+        <div id="demoMsg" role="status">Es una demostración de CALUD.IO: no se reservó ningún turno, no se cobró nada y no se envió ningún dato. En el sitio real, el turno queda agendado y el paciente recibe la confirmación y el recordatorio.</div>
+      </form>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Información práctica</h2>
+      <div class="info"><div><b>Coberturas</b><span>Consultá por tu obra social o prepaga.</span></div><div><b>Sesiones de 1 hora</b><span>Personalizadas.</span></div><div><b>Qué traer</b><span>Radiografías, resonancias o tomografías, si tenés.</span></div><div><b>Ropa cómoda</b><span>Y sin alhajas difíciles de sacar.</span></div></div>
+      <div class="contact" style="margin-top:40px">
+        <div>
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dónde atiendo</dt>
+            <dd class="addr"><b>Consultorio Belgrano</b><br>Gorostiaga 2343, 1.º B, Belgrano, CABA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Gorostiaga+2343+Belgrano+CABA" target="_blank" rel="noopener">Ver en Google Maps</a></dd>
+            <dt>Teléfono</dt>
+            <dd><a href="tel:+541147783710">(011) 4778-3710</a></dd>
+            <dt>Horarios</dt>
+            <dd>Con turno previo. La disponibilidad se ve en el turnero.</dd>
+          </dl>
+        </div>
+        <div class="faq">
+          <h2>Preguntas frecuentes</h2>
+          <details><summary>¿Duele?</summary><p>No. Algunas técnicas pueden resultar algo incómodas y se adaptan a cada paciente. En las 24 a 48 horas siguientes puede aparecer cansancio o una leve reactivación de los síntomas.</p></details><details><summary>¿Cuántas sesiones voy a necesitar?</summary><p>Depende de cada persona y de cada caso. Suelen recomendarse de 3 a 5 sesiones para evaluar resultados; los cuadros crónicos necesitan más.</p></details><details><summary>¿Qué tengo que llevar?</summary><p>Los estudios que tengas, como radiografías, resonancias o tomografías, y ropa cómoda.</p></details><details><summary>¿Puedo cambiar o cancelar el turno?</summary><p>Sí, podés reprogramarlo o cancelarlo desde el recordatorio que te llega por WhatsApp.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">Lic. Ezequiel Rimini · Gorostiaga 2343, 1.º B, Belgrano, CABA</p>
+    <p style="margin:6px 0 0">Vista previa de ejemplo preparada por CALUD.IO con datos públicos, para mostrar cómo podría verse el sitio. No es el sitio oficial y el turnero es una demostración.</p>
+  </div>
+</footer>
+
+
+
+<script>
+(function(){
+  function group(el, cb){
+    if(!el) return;
+    el.addEventListener('click', function(ev){
+      var b=ev.target.closest('button'); if(!b) return;
+      el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); if(cb) cb(b);
+    });
+  }
+  var form=document.querySelector('form.demo');
+  var lugares=JSON.parse(form.dataset.lugares||'[]');
+  var days=document.getElementById('days'), slots=document.getElementById('slots'), motivo=document.getElementById('motivo');
+  var lugarEl=document.getElementById('lugar'), pagoEl=document.getElementById('pago');
+  var steps=form.querySelectorAll('.steps li');
+  var st={day:null,seed:1,slot:null,lugar:lugares.length>1?'Todos':(lugares[0]||''),pago:'Pago en la consulta'};
+  var wd=['dom','lun','mar','mié','jue','vie','sáb'];
+  var d=new Date(); d.setDate(d.getDate()+1); var n=0;
+  while(n<6){
+    var dm=d.getDate()+'/'+(d.getMonth()+1);
+    if(d.getDay()>0 && d.getDay()<6 && ['24/12','25/12','31/12','1/1'].indexOf(dm)<0){
+      var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed','false');
+      b.dataset.seed=d.getDate(); b.textContent=wd[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1);
+      days.appendChild(b); n++;
+    }
+    d.setDate(d.getDate()+1);
+  }
+  var times=['9:00','9:40','10:20','11:00','11:40','14:00','14:40','15:20','16:00','16:40','17:20','18:00'];
+  function render(){
+    slots.innerHTML=''; st.slot=null;
+    var li=lugares.indexOf(st.lugar);
+    times.forEach(function(t,i){
+      if((i*7+st.seed+(li+1)*3)%4===0) return;
+      var where = li>=0 ? st.lugar : lugares[(i+st.seed)%lugares.length];
+      var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed','false');
+      b.dataset.t=t; b.dataset.w=where;
+      b.innerHTML=t+(lugares.length>1 && li<0 ? '<small>'+where+'</small>' : '');
+      slots.appendChild(b);
+    });
+  }
+  function mark(k){ steps.forEach(function(s,i){ s.className = i<k ? 'on' : ''; }); }
+  function summary(){
+    var ok = st.day && st.slot;
+    document.getElementById('summary').textContent = ok
+      ? motivo.value+' · '+st.day+' · '+st.slot.t+' h'+(st.slot.w?' · '+st.slot.w:'')+' · '+st.pago : 'Elegí un día y un horario.';
+    var datos = document.getElementById('nom').value && document.getElementById('cel').value;
+    mark(ok ? (datos ? 4 : 3) : 2);
+  }
+  group(days, function(b){ st.day=b.textContent; st.seed=+b.dataset.seed; render(); summary(); });
+  group(slots, function(b){ st.slot={t:b.dataset.t,w:b.dataset.w}; summary(); });
+  group(lugarEl, function(b){ st.lugar=b.textContent; render(); summary(); });
+  group(pagoEl, function(b){ st.pago=b.textContent; summary(); });
+  motivo.addEventListener('change', summary);
+  ['nom','cel'].forEach(function(id){ document.getElementById(id).addEventListener('input', summary); });
+  days.querySelector('button').click();
+  document.getElementById('confirm').addEventListener('click', function(){
+    mark(5); document.getElementById('demoMsg').style.display='block';
+  });
+})();
+</script>
+</body>
+</html>
