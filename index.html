@@ -192,7 +192,7 @@
   #gracias { padding: 16px 18px; background: var(--verde-claro); border-left: 3px solid var(--verde); border-radius: 8px; }
 
   footer a { color: inherit; }
-  footer { background: var(--azul); color: #CFE3EA; border-top: 0; padding: 28px 0 40px; font-size: 14px; color: var(--gris); }
+  footer { background: var(--azul); color: #CFE3EA; border-top: 0; padding: 28px 0 40px; font-size: 14px; }
 
   .wa {
     position: fixed; right: 18px; bottom: 18px; width: 52px; height: 52px; border-radius: 50%;
@@ -464,7 +464,7 @@
         </div>
       </div>
 
-      <div class="fila">
+      <div class="fila" style="margin-top:40px">
         <h2 style="font-size:17px">Extras</h2>
         <div>
           <table class="extras">
@@ -564,11 +564,13 @@
 
   // Próximos 5 días hábiles, cada uno con su consultorio y sus horarios.
   var dias = [];
+  // Feriados de fin de año que no se ofrecen en el ejemplo.
+  function esFeriado(x) { var md = (x.getMonth() + 1) + '/' + x.getDate(); return md === '12/24' || md === '12/25' || md === '12/31' || md === '1/1'; }
   var f = new Date();
   while (dias.length < 5) {
     f.setDate(f.getDate() + 1);
     var w = f.getDay();
-    if (w === 0 || w === 6) continue;
+    if (w === 0 || w === 6 || esFeriado(f)) continue;
     dias.push({
       etiqueta: DS[w] + ' ' + f.getDate() + '/' + (f.getMonth() + 1),
       sede: SEDES.a.dias.indexOf(w) >= 0 ? 'a' : 'b',
@@ -753,7 +755,7 @@
   // Próximos 4 días hábiles
   var dias = [];
   var d = new Date(); d.setHours(0, 0, 0, 0);
-  while (dias.length < 4) { d.setDate(d.getDate() + 1); if (d.getDay() > 0 && d.getDay() < 6) dias.push(new Date(d)); }
+  while (dias.length < 4) { d.setDate(d.getDate() + 1); var md = (d.getMonth() + 1) + '/' + d.getDate(); if (d.getDay() > 0 && d.getDay() < 6 && ['12/24', '12/25', '12/31', '1/1'].indexOf(md) < 0) dias.push(new Date(d)); }
 
   // Todos los horarios libres (algunos ya tomados, para que se vea real)
   var slots = [], n = 0, elegido = null;
